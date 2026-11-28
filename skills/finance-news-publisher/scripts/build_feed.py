@@ -173,6 +173,20 @@ def annotate_events(messages,groups):
                 raise ValueError('Event grouping cannot absorb opinions or indexed data records')
             message.update(event_key=group['event_key'],data_period=group['data_period'])
 
+def annotate_editorial_titles(messages,reviews):
+    """Mark reviewed controller paraphrases while retaining sealed source outputs."""
+    by_id={m.get('id'):m for m in messages}
+    seen=set()
+    for review in reviews:
+        key=review['message_id'];message=by_id.get(key)
+        if key in seen or message is None or message['title']!=review['reviewed_title']:
+            raise ValueError('Editorial title review does not match a unique current message')
+        if is_sector_alert(message) or not review.get('reason'):
+            raise ValueError('Editorial title review cannot change sector titles or omit its reason')
+        seen.add(key)
+        if not message['title'].startswith('【编者概括】'):message['title']='【编者概括】'+message['title']
+        message['title_type']='editorial_summary'
+
 def validate(m):
     for key in ('source_id','source_name','title','confidence','investment_impact','impact_degree','published_at'):
         if key not in m:raise ValueError('Missing seven-field property: '+key)
@@ -192,6 +206,9 @@ def validate(m):
     if not isinstance(analysis,dict) or not analysis.get('mechanism'):raise ValueError('Investment impact needs mechanism')
 
 def window_status(m,start,end,cfg,as_of=None):
+    # Calendar precision belongs to the verified source timezone, not the display timezone.
+    try:calendar_zone=ZoneInfo(m.get('source_timezone') or cfg.get('timezone','Asia/Shanghai'))
+    except (ValueError,KeyError,TypeError):calendar_zone=ZoneInfo(cfg.get('timezone','Asia/Shanghai'))
     if m.get('is_background') and not cfg.get('include_background',False):return False,'historical_background'
     published=dt(m.get('published_at'))
     if published:
@@ -207,14 +224,14 @@ def window_status(m,start,end,cfg,as_of=None):
     feed_time=dt(m.get('feed_published_at'))
     if not m.get('published_at') and not (feed_time and start<=feed_time<=end) and isinstance(date_value,str) and re.fullmatch(r'\d{4}-\d{2}',date_value):
         try:
-            month=datetime.fromisoformat(date_value+'-01').replace(tzinfo=ZoneInfo(cfg.get('timezone','Asia/Shanghai')))
+            month=datetime.fromisoformat(date_value+'-01').replace(tzinfo=calendar_zone)
             next_month=month.replace(year=month.year+1,month=1) if month.month==12 else month.replace(month=month.month+1)
             if next_month.astimezone(timezone.utc)<=start:return False,'outside_month_window'
         except ValueError:pass
     # A known old calendar date must not become current merely because we fetched it now.
     if isinstance(date_value,str) and re.match(r'^\d{4}-\d{2}-\d{2}',date_value):
         try:
-            known_day=datetime.fromisoformat(date_value[:10]).replace(tzinfo=ZoneInfo(cfg.get('timezone','Asia/Shanghai')))
+            known_day=datetime.fromisoformat(date_value[:10]).replace(tzinfo=calendar_zone)
             if (known_day+timedelta(days=1)).astimezone(timezone.utc)<=start:return False,'outside_date_window'
         except ValueError:pass
     for field in ('feed_published_at','updated_at'):
@@ -232,7 +249,7 @@ def window_status(m,start,end,cfg,as_of=None):
         if start<=observed<=(as_of or end):return True,'observation_during_run_not_first_publication'
     if isinstance(date_value,str) and re.match(r'^\d{4}-\d{2}-\d{2}(?:T|$)',date_value):
         try:
-            day=datetime.fromisoformat(date_value[:10]).replace(tzinfo=ZoneInfo(cfg.get('timezone','Asia/Shanghai')))
+            day=datetime.fromisoformat(date_value[:10]).replace(tzinfo=calendar_zone)
             if day.astimezone(timezone.utc)<=end and (day+timedelta(days=1)).astimezone(timezone.utc)>start:return True,'date_precision_window_overlap' if len(date_value)==10 else 'date_window_overlap_timezone_unknown'
         except ValueError:pass
         return False,'outside_date_window'
@@ -588,6 +605,7 @@ def build(manifest,previous,cfg):
             except (ValueError,TypeError,KeyError) as exc:reason='invalid: '+str(exc)
             if reason:rejected.append({'id':m.get('id'),'source_id':m.get('source_id'),'reason':reason})
             else:accepted.append(public_message(m))
+    annotate_editorial_titles(accepted,manifest.get('editorial_titles',[]))
     annotate_events(accepted,manifest.get('event_groups',[]))
     old=deepcopy(previous or {'items':[]})
     changes,source_records,incremental=incremental_records(accepted,old)

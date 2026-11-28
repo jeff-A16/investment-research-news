@@ -32,3 +32,6 @@ GitHub文件浏览地址不能直接作为RSS订阅地址。feed.xml为RSS 2.0�
 
 
 最近运行 20261128T140432Z-scheduled-evening 已完成139项启用来源/板块对象、148个必检子项的所列范围任务：14项取得可发内容，72项无合格新增，53项保留访问/数据限制；微博停用。当前RSS显示35条，原始明细461条；38板块监控本轮无新进入提醒。五个Skill均使用固定版SkillOpt回放真实任务，未获严格改善，不修改Skill。不是全站穷尽或所有来源有新消息。[逐源覆盖](runs/20261128T140432Z-scheduled-evening/source-audit.json)与[复盘](runs/20261128T140432Z-scheduled-evening/evolution-review.json)。
+
+
+最近运行 20261128T225754Z-scheduled-morning 已完成139项启用来源/板块对象、148个必检子项的所列范围任务：8项取得可发内容，75项无合格新增，56项保留访问/数据限制；微博停用。当前RSS显示47条，原始明细473条；38板块监控本轮无新进入提醒。五个Skill均使用固定版SkillOpt回放真实任务，未获严格改善，入口文本保留；另修复来源时区边界代码，88项测试通过。不是全站穷尽或所有来源有新消息。[逐源覆盖](runs/20261128T225754Z-scheduled-morning/source-audit.json)与[复盘](runs/20261128T225754Z-scheduled-morning/evolution-review.json)。

@@ -338,4 +338,28 @@ class FeedTests(unittest.TestCase):
   old=dict(m,published_at='2026-11-20T00:00:00Z',updated_at='2026-11-26T13:00:00Z',material_update=True)
   self.assertEqual('material_analysis_revision',feed.window_status(old,start,end,{},asof)[1])
   self.assertFalse(feed.window_status(dict(m,published_at='2026-11-26T15:00:00Z'),start,end,{},asof)[0])
+
+
+
+class SourceCalendarWindowTests(unittest.TestCase):
+ def test_late_us_update_is_not_rejected_as_a_china_calendar_day(self):
+  m=message(layer=3,source_id='S13',source_role='sentiment-index',published_at=None,data_period='2026-11-27',source_timezone='America/New_York',updated_at='2026-11-27T18:59:59-05:00',observed_at='2026-11-28T22:57:54+00:00')
+  allowed,reason=feed.window_status(m,feed.dt('2026-11-27T22:57:54+00:00'),feed.dt('2026-11-28T22:57:54+00:00'),{'timezone':'Asia/Shanghai'},feed.dt('2026-11-28T23:00:00+00:00'))
+  self.assertTrue(allowed);self.assertEqual(reason,'updated_at_not_first_publication');self.assertIsNone(m['published_at'])
+ def test_old_china_snapshot_stays_old_despite_current_observation(self):
+  m=message(layer=2,source_id='M26',source_role='vendor_data',published_at=None,data_period='2026-11-27',source_timezone='Asia/Shanghai',observed_at='2026-11-28T22:57:54+00:00')
+  allowed,reason=feed.window_status(m,feed.dt('2026-11-27T22:57:54+00:00'),feed.dt('2026-11-28T22:57:54+00:00'),{'timezone':'Asia/Shanghai'},feed.dt('2026-11-28T23:00:00+00:00'))
+  self.assertFalse(allowed);self.assertEqual(reason,'outside_date_window')
+
+class EditorialTitleReviewTests(unittest.TestCase):
+ def test_only_reviewed_paraphrases_are_marked_and_identity_is_preserved(self):
+  original=message();marked=message(id='b',original_url='https://example.org/b');before=feed.identity_aliases(marked)
+  review=dict(message_id='b',reviewed_title=marked['title'],reason='Controller used a shorter paraphrase')
+  feed.annotate_editorial_titles([original,marked],[review])
+  self.assertEqual(original['title'],'央行公告 & <观察>');self.assertEqual(marked['title'],'【编者概括】央行公告 & <观察>');self.assertEqual(marked['title_type'],'editorial_summary');self.assertEqual(feed.identity_aliases(marked),before)
+ def test_stale_or_sector_title_review_is_rejected(self):
+  with self.assertRaises(ValueError):feed.annotate_editorial_titles([message()],[dict(message_id='a',reviewed_title='old title',reason='changed')])
+  m=low_message()
+  with self.assertRaises(ValueError):feed.annotate_editorial_titles([m],[dict(message_id=m['id'],reviewed_title=m['title'],reason='Cannot override fixed sector title')])
+
 if __name__=='__main__':unittest.main()

@@ -8,7 +8,7 @@
     <generator>finance-news-publisher/1.1</generator>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/investment-research-news/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 14:17:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:33:18 GMT</lastBuildDate>
     <item>
       <title>2026年11月中国采购经理指数运行情况</title>
       <link>https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html</link>
@@ -24,6 +24,55 @@
       <category>一层·权威与一手</category>
       <category>二层·媒体数据研报</category>
       <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;商务部、海关总署&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"&gt;商务部、海关总署（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html"&gt;商务部、海关总署（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://m.21jingji.com/article/20261130/herald/61569b0e0c23ec72e4c8fecbf5ebc092.html"&gt;21财经转载商务部（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.10jqka.com.cn/20261130/c682373841.shtml"&gt;同花顺转载官方文件（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-11-30T20:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;97&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响机器人基金、工业自动化产业。机器人整机、关节和控制软件企业的出口交付、合规成本及海外收入预期可能受影响，采购方也可能调整供应链；范围由具体参数、技术用途和许可审查决定，应逐产品核对，不能将所有机器人出口视为被禁止。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;4&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;商务部、海关总署第63号公告将满足列明重量、运动或通信等条件的腿式机器人、专用关节及相关软件和技术纳入出口许可管制，12月29日起实施；基础研究控制技术等有明确例外，符合规定的许可申请可获批准，并非一律禁运。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】英伟达扩大出口合规：非美新云GPU核验及治理升级</title>
+      <link>https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs</link>
+      <guid isPermaLink="false">urn:investment-research-news:10fc3a5c44aa0c7f7665a6ea740985985e782bff9ebb64c1deef9031e1ce2965</guid>
+      <category>一层·权威与一手</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;NVIDIA&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"&gt;NVIDIA（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.gelonghui.com/p/7601029.html"&gt;格隆汇（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】英伟达扩大出口合规：非美新云GPU核验及治理升级&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-11-30&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;96&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响半导体基金、AI云服务基金。GPU身份核验、客户审计及合规治理可能增加部分新云服务商运营成本并影响芯片交付和云算力配置，英伟达亦需平衡销售与合规；效果取决于具体规则、地区和客户适用范围，不能把公司声明视作所有客户停供。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;英伟达将要求非美新云服务商以Fleet Intelligence核验GPU身份和位置、继续交付后检查，设首席合规官和国安评估团队，并执行远程访问规定；公司安排与监管规则分别记录，未扩写为新增全面禁售令。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>高盛：量化2850亿美元抛售近尾声，美股或迎年末反弹</title>
+      <link>https://wallstreetcn.com/articles/3787028</link>
+      <guid isPermaLink="false">urn:investment-research-news:7a9178c8bab9912405385c356a86c19c24c2668ec78dc394351c3879f01c21aa</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787028"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;高盛：量化2850亿美元抛售近尾声，美股或迎年末反弹&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;83&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美股宽基基金、科技基金。若机械性卖盘减弱，短期流动性和风险溢价可能改善；AI融资成本、真实盈利及政策变化仍可能抵消技术支撑，情景模型不能确认市场底部。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;高盛估算系统性资金自9月累计抛售约2850亿美元，并预测12月初卖压可能消退；资金流及回补规模是模型估计，不是已经发生的买入承诺。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】复盘11月27日United Fidelity关闭：多户住宅贷款风险</title>
+      <link>https://wallstreetcn.com/articles/3787012</link>
+      <guid isPermaLink="false">urn:investment-research-news:3186e2fb43686e7861af0d0f5917f1411900ae2c9bb1cfa0a7a20a0e03044164</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787012"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html"&gt;OCC（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523"&gt;FDIC（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】复盘11月27日United Fidelity关闭：多户住宅贷款风险&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;86&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美国银行基金、商业地产信用资产。高利率和贷款集中可能通过再融资压力及减值影响地区银行资本，保险与接管安排则有助于承接存款；单家机构的资产质量不能外推为全行业同时恶化。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;本篇复盘11月27日已发生的United Fidelity Bank关闭，OCC及FDIC原文可核；59亿美元为9月底资产规模，新增报道着重讨论多户住宅贷款风险，不把旧接管事件写成今天新发生。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>加州地震扰乱炼油生产！雪佛龙两大核心装置关停，11.8万桶日产能受影响</title>
+      <link>https://wallstreetcn.com/articles/3787024</link>
+      <guid isPermaLink="false">urn:investment-research-news:71270947ccc7394cd961cdac649d0eb5cd51b7b9d4319950d86d51bc544da962</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787024"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;加州地震扰乱炼油生产！雪佛龙两大核心装置关停，11.8万桶日产能受影响&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;81&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响能源基金、美国炼油及航空股。炼厂中断可能抬升区域燃料价差、增加航空等用油成本，但影响取决于停工时长、库存与替代供应；装置能力和实际产量损失必须分开。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;媒体援引Wood Mackenzie称地震后雪佛龙两套装置停运，涉及名义加工能力11.8万桶/日；公司仅确认安全系统触发，未确认装置状态及重启日，不能据此认定同额实际减产。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bloom Energy暴涨！SpaceX拟采用其燃料电池，总容量达4.3吉瓦</title>
+      <link>https://wallstreetcn.com/articles/3787026</link>
+      <guid isPermaLink="false">urn:investment-research-news:a813f4e824c330ca35023a12b40d638b45ade9a35e4c4828f950945afddb71ef</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787026"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.streetinsider.com/Reuters/SpaceX%2Bto%2Buse%2BBloom%2Bfuel%2Bcells%2Bfor%2BTexas%2BAI%2Bdata%2Bcenter%2C%2BBloomberg%2BNews%2Breports/27415854.html"&gt;路透（StreetInsider实际转载）（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;Bloom Energy暴涨！SpaceX拟采用其燃料电池，总容量达4.3吉瓦&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;84&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响燃料电池及电力设备基金、AI基础设施基金。潜在大项目可能扩大供电设备需求，但合同、许可、融资和施工决定收入兑现；规划装机规模不能直接折算企业订单或利润。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;报道援引SpaceX11月13日得州许可申请，拟在数据中心采用约4.3GW的Bloom燃料电池；可追溯路透转载也作此归因，仍不等于已签订单、许可已获批或设备已交付。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>伊拉克否认考虑退出欧佩克，称产能评估分歧不构成与沙特的争端</title>
+      <link>https://wallstreetcn.com/articles/3787022</link>
+      <guid isPermaLink="false">urn:investment-research-news:290636133dd95e5fbb8269003ec66732c92b47d28afe5d07cd34141868f4446d</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787022"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;伊拉克否认考虑退出欧佩克，称产能评估分歧不构成与沙特的争端&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;84&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响原油基金、能源股票基金。产油国配额协商会影响供应预期和油价风险溢价，但否认声明与最终产量安排不同；需跟踪正式决定、实际生产和运输恢复。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;报道伊拉克石油部否认考虑退出欧佩克，称产能评估分歧为技术问题；匿名人士此前的讨论说法不等同正式退出，配额谈判也尚非新产量已生效。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CoreWeave启动43亿美元芯片贷款发行，以Meta合同作支撑降低融资成本</title>
+      <link>https://wallstreetcn.com/articles/3787011</link>
+      <guid isPermaLink="false">urn:investment-research-news:14d6aa20c184b0031255c63159fd4558f8c04294e99ba1d513f1a8d352f2d0c4</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787011"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;CoreWeave启动43亿美元芯片贷款发行，以Meta合同作支撑降低融资成本&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;84&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响AI云服务基金、科技信用债。资产支持融资可能改善资金可得性和部分借款成本，但项目现金流、抵押品折旧、母公司杠杆及交易条件仍影响风险；不能把表外结构当风险消失或融资已经完成。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;报道称CoreWeave拟通过独立实体筹集43亿美元芯片贷款，以Meta合同下GPU资产作抵押，预期评级及认购仍在发行阶段；Meta客户合同不等于Meta为贷款提供保证。&lt;/p&gt;</description>
     </item>
     <item>
       <title>工业和信息化部等四部门关于印发《生物制造产业发展“十五五”规划》的通知</title>
@@ -53,7 +102,7 @@
       <guid isPermaLink="false">urn:investment-research-news:fddd9b3652a3a0100a2269425796791ad31812e32e851a4cdb00aa123f8a4a14</guid>
       <pubDate>Mon, 30 Nov 2026 13:43:32 GMT</pubDate>
       <category>二层·媒体数据研报</category>
-      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻（正文所引机构/记者归属留存）&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787010"&gt;华尔街见闻（正文所引机构/记者归属留存）（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管 - 华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-11-30T21:43:32+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;87&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响AI软件基金、云计算基金。模型交付延后可能影响AI平台收入节奏、客户迁移和算力采购，安全成本也会改变盈利预期；需区分公司实施安排、CEO监管建议和未来经营结果。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;Anthropic CEO披露下一代训练至少延后六周至明年1月，并拟增加安全验证；加强独立审计和自我改进限制是其政策主张，不等于政府已出台新规。&lt;/p&gt;</description>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻转述Anthropic CEO&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787010"&gt;华尔街见闻转述Anthropic CEO（原始出处）；华尔街见闻（正文所引机构/记者归属留存）（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管 - 华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-11-30T21:43:32+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;87&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响AI软件基金、云计算基金。训练及安全等待安排可能改变产品交付、算力采购和商业化节奏；公司实施安排、CEO政策建议和政府监管决定必须区分，不能把主张当作已对全行业生效。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;Anthropic CEO披露下一代训练至少延后六周至明年1月，并主张国会要求开发商使用最新模型训练下一版之前等待60—90天；另有14天模型使用前等待安排，建议尚不等于政府已立法。&lt;/p&gt;</description>
     </item>
     <item>
       <title>如果AI周期转向，投资者需要下调多少预期？ - 华尔街见闻</title>
@@ -346,6 +395,70 @@
       <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3786881"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;美国10月贸易逆差创一年半新高：受AI基建推动，进口额刷新历史纪录&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-11-28T05:53:20+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;86&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美债基金、美元、AI设备供应链。进口及逆差变化会影响GDP核算、关税预期和海外设备订单；增长修正仍取决于其他分项和后续正式数据。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;报道称美国10月商品贸易逆差1495亿美元、进口3653亿美元，并引述机构下调GDP预测；商品贸易数据与全部贸易及GDP贡献不能直接等同。&lt;/p&gt;</description>
     </item>
     <item>
+      <title>理财产品提前终止公告同比增八成，低利率下管理逻辑生变</title>
+      <link>https://www.yicai.com/news/103460698.html</link>
+      <guid isPermaLink="false">urn:investment-research-news:8e6f2942f14723e0245a73118daa02bbee4421e73bfe3b76dd3de0bef6d32e3e</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;第一财经 陈君君&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.yicai.com/news/103460698.html"&gt;第一财经 陈君君（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;理财产品提前终止公告同比增八成，低利率下管理逻辑生变&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-11-30T21:43:59&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;87&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响银行理财、货币及债券基金。提前终止会改变投资者资金回收与再配置节奏，低利率、底层资产期限及产品规模会影响管理经济性；不能仅凭公告增多认定信用危机或保证本金收益。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;第一财经据Wind统计，1—11月银行理财提前终止公告1770条，同比约增81%；公告涉及止盈、规模和运营等多重因素，数量不等于独立产品或亏损事件数量。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】美财政部11月30日国债曲线：10年4.93%、30年5.31%</title>
+      <link>https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026</link>
+      <guid isPermaLink="false">urn:investment-research-news:cb467572fe199c9897dded38b4391624d4e85c6ef29a20769dd381e0e7dcc42a</guid>
+      <category>一层·权威与一手</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;美国财政部&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;amp;field_tdr_date_value=2026"&gt;美国财政部（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】美财政部11月30日国债曲线：10年4.93%、30年5.31%&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;96&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美债基金、美元及黄金基金。收益率曲线影响债券久期回报、美元融资成本及黄金机会成本，长久期资产对利率变化更敏感；基金表现仍取决于实际持仓、票息、汇率和信用利差，曲线不是单笔可成交报价。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;财政部当日平价收益率曲线显示2年4.74%、10年4.93%、30年5.31%；为官方曲线估值，不能与媒体盘中最后成交收益率直接混作同一报价。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】上金所12月1日延时行情：Au99.99为783元/克</title>
+      <link>https://www.sge.com.cn/h5_sjzx/yshq</link>
+      <guid isPermaLink="false">urn:investment-research-news:b8716bd225eeeeb1dba66581d9ebe234f3dbf5da8dd9cc23ac1c96ab71211c0b</guid>
+      <category>一层·权威与一手</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;上海黄金交易所&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.sge.com.cn/h5_sjzx/yshq"&gt;上海黄金交易所（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】上金所12月1日延时行情：Au99.99为783元/克&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;96&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;国内金价会传导至黄金ETF净值和矿企收入，但汇率、国内升贴水、成本与套保会改变幅度；延时价格不能证明长期估值触底，也不能直接与美元/盎司的海外报价比较。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;上金所12月1日延时表显示Au99.99最新783.0元/克、Au(T+D)779.4元/克；属于延时最新价，未当作已经确认的当日收盘价。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI股月末连涨两日，美存储与光通信股继续领涨，标普11月仍累跌3%，黄金冲高转跌</title>
+      <link>https://wallstreetcn.com/articles/3786985</link>
+      <guid isPermaLink="false">urn:investment-research-news:e324aebcb63a435d44b91854b04f16e001e097b97b31c1d7231d3c0da1e9895d</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3786985"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;AI股月末连涨两日，美存储与光通信股继续领涨，标普11月仍累跌3%，黄金冲高转跌&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;88&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美股宽基基金、半导体及科技基金。科技股反弹可能修复相关基金净值，但利率、信用融资及盈利兑现仍会约束持续性；单日上涨与整月表现不同，也不能替代估值历史分位。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;美股11月30日收盘段显示标普500涨0.65%、纳指涨1.45%、道指涨0.10%，AI链领涨，但标普全月仍跌约3.2%；只取明确收盘段，未混用正文保留的旧盘中数字。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>21评论丨预期转强的三道坎定能迈过 - 21财经</title>
+      <link>https://m.21jingji.com/article/20261201/c88ae8dd2f4defe5a47cf4c774f4e152.html</link>
+      <guid isPermaLink="false">urn:investment-research-news:b58e9cdfcec30c4efd93e3c21b943de629658676cf062189b5f37acb5e783ede</guid>
+      <pubDate>Mon, 30 Nov 2026 23:00:00 GMT</pubDate>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;21世纪经济报道 罗俊、邓燕飞&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://m.21jingji.com/article/20261201/c88ae8dd2f4defe5a47cf4c774f4e152.html"&gt;21世纪经济报道 罗俊、邓燕飞（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;21评论丨预期转强的三道坎定能迈过 - 21财经&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-12-01T07:00:00+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;84&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响A股消费基金、地产链及制造业基金。若收入、房产和名义价格预期改善，可能带动消费及企业投资；新产业盈利向广泛就业传导仍需时间，宏观平均增长不能直接折算所有企业或家庭的收益。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;罗俊、邓燕飞讨论预期转强需跨过房地产、价格与就业收入传导等约束，区分平均宏观改善和家庭体感；这是评论分析，不是新政策决定或确定拐点。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>右派赢得西班牙大选，高盛：财政整顿前景趋于乐观，股债有望重新定价</title>
+      <link>https://wallstreetcn.com/articles/3787009</link>
+      <guid isPermaLink="false">urn:investment-research-news:f22bdbd910f93b79400d3c5a9a2eedd74eecd888daa5ea1e4a6fed558fe15c21</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787009"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;右派赢得西班牙大选，高盛：财政整顿前景趋于乐观，股债有望重新定价&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;84&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响欧洲股票基金、西班牙债券、欧元资产。财政及预算路径可能改变西班牙国债利差和企业预期，但联盟协商、既有支出与欧盟规则会约束落地；不同机构判断不能合并成确定结论。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;高盛看好西班牙选举后财政整顿及债券重估，ING对短期增长改善较谨慎；组阁、预算和赤字均含未来假设，不是已完成政策。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>11月大宗商品全线下挫：油价6月以来首次月度下跌，铜价创十五年最差月度表现</title>
+      <link>https://wallstreetcn.com/articles/3787025</link>
+      <guid isPermaLink="false">urn:investment-research-news:9a82c0e490db20d6f07a96af3d9688248ea65c2c4c3563df57d6770eec06013d</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787025"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;11月大宗商品全线下挫：油价6月以来首次月度下跌，铜价创十五年最差月度表现&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;82&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响原油及有色基金、能源和周期股票基金。能源与金属下跌可能压缩上游利润、缓解下游成本，也反映美元及需求预期变化；月度回报不能与当日涨跌或不同到期合约混用，供应和库存仍需核验。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;月度回顾称原油11月下跌约18%，工业金属亦明显承压；报道将中东出口恢复、美元走强和AI资本开支预期调整作为影响因素，供应过剩仍是预期，未当已确认结果。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI提议为超级智能设定能力上限，要求保障措施先行</title>
+      <link>https://wallstreetcn.com/articles/3787023</link>
+      <guid isPermaLink="false">urn:investment-research-news:ff055653fec6c4b91a6d8f69077d24a65b7bb4cd5daa46e34d0bb12f610599a1</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787023"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;OpenAI提议为超级智能设定能力上限，要求保障措施先行&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;84&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响AI软件基金、云计算基金。更严格的安全验证可能改变训练成本、产品发布时间和竞争节奏，但商业影响取决于实际执行与监管采纳；原则性表态不直接证明需求或盈利变化。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;OpenAI联合创始人提出超级智能能力上限与保障措施先行的原则，并倡议其他实验室承诺；属于企业主张，不是政府已出台监管上限。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>美股暴跌之际，企业高管逆势抄底，内部人买入比例创18个月新高</title>
+      <link>https://wallstreetcn.com/articles/3787018</link>
+      <guid isPermaLink="false">urn:investment-research-news:a6848221674d6d0a8ef6c6ebcc752aad5c34781b82540f96f89d904cd59ee66d</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787018"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;美股暴跌之际，企业高管逆势抄底，内部人买入比例创18个月新高&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;83&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美股宽基基金、主动权益基金。内部人交易可能提供公司信心的参考，但动机、规模及计划交易差异很大，AI投资回报和融资压力仍决定基本面；样本比率不能作本系统板块低位触发。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;华盛顿服务样本称11月至少585家公司内部人士买入本公司股票，买卖比率0.56；样本和交易口径不等同全市场净流入，也不能证明企业整体低估。&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>A股放量回升，科创50指数站上60日线，跨年行情可期</title>
       <link>https://www.yicai.com/news/103460806.html</link>
       <guid isPermaLink="false">urn:investment-research-news:1dfcc5440254066416775a6b3dd6039f8fe809d45e3b7b8505eca2632e45c3d0</guid>
@@ -407,6 +520,13 @@
       <guid isPermaLink="false">urn:investment-research-news:a7139b46bf2c4aabf84976000e1309be792cb6a4c61df231cc625088ca838a1b</guid>
       <category>一层·权威与一手</category>
       <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;上海黄金交易所&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.sge.com.cn/h5_sjzx/yshq"&gt;上海黄金交易所（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】上金所11月30日延时行情：Au99.99为776.3元/克&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;96&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;国内金价变化会传导至黄金ETF净值及矿企收入，但汇率、国内升贴水、成本与套保会改变幅度；该表为延时最新价，不能据此认定收盘表现或长期估值触底。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;上金所当日延时表显示Au99.99最新776.3元/克、Au(T+D)776.0元/克；不是已确认收盘价，未把海外美元盎司报价与国内元/克直接比较。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>大摩：MLCC市场规模五年翻倍，村田还有六成上涨空间</title>
+      <link>https://wallstreetcn.com/articles/3787000</link>
+      <guid isPermaLink="false">urn:investment-research-news:dcc64d408bd2e3f53f5bd83b390910a897326ce5ee72b40f5c0344b2082ba0f2</guid>
+      <category>二层·媒体数据研报</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787000"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;大摩：MLCC市场规模五年翻倍，村田还有六成上涨空间&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;82&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响电子元件基金、日本科技基金。AI服务器元件需求可能改善产品组合与供应商议价权，但产能、竞争和真实采购决定利润；长期规模及目标价对假设敏感，不能按预测空间承诺基金收益。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;大摩29日报告、30日媒体解读预测MLCC市场2030年约317亿美元并给村田8000日元目标；市场规模、目标价和上涨空间均是研究假设，不是已实现经营成果。&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI驱动黑客攻击激增！网络安全公司应接不暇、已无力接收新客户 - 华尔街见闻</title>
@@ -833,6 +953,13 @@
       <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3786884"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;Anthropic周五收涨10.98%至91.88美元，重新站上发行价&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-11-28T07:05:13+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;86&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响Anthropic及美股科技基金。IPO股票的高波动会影响持有它的科技组合和风险偏好，但重返发行价不代表盈利或现金流已改善。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;报道Anthropic周五收盘91.88美元、上涨10.98%，重新高于83美元发行价；这是单日价格表现，不构成估值低位结论。&lt;/p&gt;</description>
     </item>
     <item>
+      <title>【编者概括】Polymarket十二月决议“加息25基点”Yes指示价95.10%</title>
+      <link>https://polymarket.com/event/fed-decision-in-december-20260729232808632</link>
+      <guid isPermaLink="false">urn:investment-research-news:5efa8304b9c1215cc38ed029249872fb1798190fc9e38116e8246f9b7a828fad</guid>
+      <category>三层·社交与情绪</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;Polymarket&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://polymarket.com/event/fed-decision-in-december-20260729232808632"&gt;Polymarket（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamma-api.polymarket.com/events?slug=fed-decision-in-december-20260729232808632"&gt;Polymarket（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】Polymarket十二月决议“加息25基点”Yes指示价95.10%&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;94&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美债基金、黄金基金、美股基金。参与者对政策路径的价格变化可能影响久期、美元和黄金机会成本预期，但交易深度、价差和结算规则会改变指示价；实际决议及资产回报仍可能与市场定价不同。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;1&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;五项独立Yes指示价为降息至少50基点0.15%、降息25基点0.15%、不变2.20%、加息25基点95.10%、加息至少50基点2.35%；与上次相比尾部定价变化，不归一为互斥概率，也不当官方概率。&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>【编者概括】华安70只基金新增投顾专用T类份额，发售日另告</title>
       <link>https://www.huaan.com.cn/upload2010/2026/11/29/131029601_0_f8c18f61-3368-34d0-99be-cc7392f83ca9.pdf</link>
       <guid isPermaLink="false">urn:investment-research-news:086cc66fa3fee1da84fcbb7268ee907187c02d8031d23e9ed8839ad3e00b3455</guid>
@@ -867,13 +994,6 @@
       <guid isPermaLink="false">urn:investment-research-news:b294500963cafa9fb8e2f822bd0ae8f2d0c7978ed94f2dd2ef8b7248ee670570</guid>
       <category>三层·社交与情绪</category>
       <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;CNN Fear &amp;amp; Greed Index&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.cnn.com/markets/fear-and-greed"&gt;CNN Fear &amp;amp; Greed Index（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】CNN恐惧贪婪指数29，仍处恐惧区间&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;92&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美股宽基基金、美股科技基金。情绪改善可能影响风险偏好和短期仓位，但指标包含市场价格及波动因素，并不独立证明盈利改善或底部；应与企业现金流、利率和估值交叉判断。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;1&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;CNN主面板与当日时间线均显示29（恐惧），前收24；它是多指标情绪综合值，不是股票历史估值或确定的买卖信号。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>【编者概括】Polymarket十二月决议“加息25基点”Yes指示价96.05%</title>
-      <link>https://polymarket.com/event/fed-decision-in-december-20260729232808632</link>
-      <guid isPermaLink="false">urn:investment-research-news:5efa8304b9c1215cc38ed029249872fb1798190fc9e38116e8246f9b7a828fad</guid>
-      <category>三层·社交与情绪</category>
-      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;Polymarket&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://polymarket.com/event/fed-decision-in-december-20260729232808632"&gt;Polymarket（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamma-api.polymarket.com/events?slug=fed-decision-in-december-20260729232808632"&gt;Polymarket（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】Polymarket十二月决议“加息25基点”Yes指示价96.05%&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;94&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美债基金、黄金基金、美股基金。参与者对政策路径的定价变化可能影响久期、美元和黄金的机会成本预期；流动性、交易价差和结算定义会影响指示价，最终决议及实际资产反应仍可能不同。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;1&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;五项独立合约Yes指示价分别为降息至少50基点0.15%、降息25基点0.15%、不变2.45%、加息25基点96.05%、加息至少50基点1.05%；不作合计归一，也不当官方概率。&lt;/p&gt;</description>
     </item>
     <item>
       <title>【编者概括】Polymarket 12月美联储决议：不变合约Yes指示价由4.00%降至3.55%</title>

@@ -62,6 +62,13 @@ def bounded_adopt(before, proposed, staging_dir, cfg, adopt_fn):
     return adopt_fn(staging_dir, cfg=cfg), None
 
 
+def final_test_adopt(before, proposed, staging_dir, cfg, adopt_fn, measured):
+    """A completed but failed final test rejects adoption without losing its result."""
+    if measured['hard'] != 1.0 or measured['soft'] != 1.0:
+        return [], 'candidate did not pass every final test check'
+    return bounded_adopt(before, proposed, staging_dir, cfg, adopt_fn)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--engine-root', required=True)
@@ -137,10 +144,8 @@ def main():
             if report.accepted and a.adopt and a.backend != 'mock':
                 if report.holdout_leaked or not report.candidate_score > report.baseline_score:
                     raise ValueError('candidate lacks a clean held-out gain')
-                if measured['hard'] != 1.0 or measured['soft'] != 1.0:
-                    raise ValueError('candidate did not pass every final test check')
-                adopted, adoption_rejection = bounded_adopt(
-                    before, proposed, outcome.staging_dir, cfg, adopt)
+                adopted, adoption_rejection = final_test_adopt(
+                    before, proposed, outcome.staging_dir, cfg, adopt, measured)
             result = {'skill': skill, 'status': 'completed', 'engine_sha': sha,
                 'backend': a.backend, 'tasks': len(tasks), 'baseline': report.baseline_score,
                 'candidate': report.candidate_score, 'gate': report.gate_action,

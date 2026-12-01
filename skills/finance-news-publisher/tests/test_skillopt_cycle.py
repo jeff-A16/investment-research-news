@@ -50,5 +50,44 @@ class AdoptionTests(unittest.TestCase):
             self.assertEqual(before + 'x' * 2000, proposed.read_text())
 
 
+    def test_failed_final_after_gate_gain_keeps_result_and_does_not_adopt(self):
+        before = 'name: example\ndescription: Example\nreferences/contract.md\n'
+        with tempfile.TemporaryDirectory() as d:
+            proposed = Path(d) / 'proposed_SKILL.md'
+            proposed.write_text(before)
+            measured = dict(n_test=1, hard=0.0, soft=0.75)
+            def forbidden_adopt(*args, **kwargs):
+                self.fail('Final-test-rejected proposal reached adoption')
+            adopted, reason = m.final_test_adopt(before, proposed, d, None, forbidden_adopt, measured)
+            self.assertEqual([], adopted)
+            self.assertIn('final test', reason)
+            self.assertEqual(dict(n_test=1, hard=0.0, soft=0.75), measured)
+            self.assertEqual(before, proposed.read_text())
+
+    def test_passing_final_continues_through_bounded_upstream_adopt(self):
+        before = 'name: example\ndescription: Example\nreferences/contract.md\n'
+        with tempfile.TemporaryDirectory() as d:
+            proposed = Path(d) / 'proposed_SKILL.md'
+            proposed.write_text(before)
+            called = []
+            def real_boundary(stage, cfg):
+                called.append((stage, cfg))
+                return ['upstream-receipt']
+            adopted, reason = m.final_test_adopt(before, proposed, d, None, real_boundary, dict(hard=1.0, soft=1.0))
+            self.assertEqual(['upstream-receipt'], adopted)
+            self.assertIsNone(reason)
+            self.assertEqual([(d, None)], called)
+
+    def test_other_adoption_errors_are_not_swallowed(self):
+        before = 'name: example\ndescription: Example\nreferences/contract.md\n'
+        with tempfile.TemporaryDirectory() as d:
+            proposed = Path(d) / 'proposed_SKILL.md'
+            proposed.write_text(before)
+            def broken_adopt(*args, **kwargs):
+                raise RuntimeError('real upstream error')
+            with self.assertRaisesRegex(RuntimeError, 'real upstream error'):
+                m.final_test_adopt(before, proposed, d, None, broken_adopt, dict(hard=1.0, soft=1.0))
+
+
 if __name__ == '__main__':
     unittest.main()

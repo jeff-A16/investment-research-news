@@ -103,6 +103,23 @@ def append_unlocked(run, kind, data):
     events = read_events(run)
     if any(e['type'] == 'run_end' for e in events) and kind not in ('run_export',):
         raise ValueError('Run is closed; create a new run with parent_run for further work')
+    if kind in ('tool_start', 'tool_end'):
+        if not isinstance(data, dict) or not isinstance(data.get('call_id'), str) or not data['call_id']:
+            raise ValueError('Tool event requires a nonempty call_id')
+        if kind == 'tool_start':
+            if not isinstance(data.get('tool'), str) or not data['tool']:
+                raise ValueError('tool_start requires tool')
+            ids = data.get('source_ids')
+            if not isinstance(ids, list) or not ids or not all(isinstance(x, str) and x for x in ids):
+                raise ValueError('tool_start requires source_ids')
+        else:
+            duration = data.get('duration_ms')
+            if data.get('status') not in ('success', 'error', 'cancelled', 'timeout'):
+                raise ValueError('tool_end requires valid status')
+            if isinstance(duration, bool) or not isinstance(duration, (int, float)) or duration < 0 or not isinstance(data.get('truncated'), bool):
+                raise ValueError('tool_end requires duration_ms and truncated')
+            if 'result' not in data and not data.get('result_paths'):
+                raise ValueError('tool_end requires result or result_paths')
     meta = json.loads((run / 'manifest.json').read_text())
     event = {'seq': len(events)+1, 'at': now(), 'run_id': meta['run_id'],
              'skill': meta['skill'], 'type': kind, 'data': clean(data),

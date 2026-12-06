@@ -8,7 +8,7 @@
     <generator>finance-news-publisher/1.1</generator>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/investment-research-news/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 14:28:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:17:51 GMT</lastBuildDate>
     <item>
       <title>【编者概括】英伟达提交季报延期通知，披露内控重大缺陷</title>
       <link>https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm</link>
@@ -158,6 +158,33 @@
       <category>一层·权威与一手</category>
       <category>二层·媒体数据研报</category>
       <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;商务部、海关总署&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"&gt;商务部、海关总署（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html"&gt;商务部、海关总署（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://m.21jingji.com/article/20261130/herald/61569b0e0c23ec72e4c8fecbf5ebc092.html"&gt;21财经转载商务部（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.10jqka.com.cn/20261130/c682373841.shtml"&gt;同花顺转载官方文件（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-11-30T20:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;97&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响机器人基金、工业自动化产业。机器人整机、关节和控制软件企业的出口交付、合规成本及海外收入预期可能受影响，采购方也可能调整供应链；范围由具体参数、技术用途和许可审查决定，应逐产品核对，不能将所有机器人出口视为被禁止。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;4&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;商务部、海关总署第63号公告将满足列明重量、运动或通信等条件的腿式机器人、专用关节及相关软件和技术纳入出口许可管制，12月29日起实施；基础研究控制技术等有明确例外，符合规定的许可申请可获批准，并非一律禁运。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】媒体梳理稳市资金变化，ETF申购与融资买入口径分开</title>
+      <link>https://finance.sina.com.cn/roll/2026-12-07/doc-inkcfxsx3592838.shtml</link>
+      <guid isPermaLink="false">urn:investment-research-news:213d480cc406be63c7bc0f3831f079df4a62944fb924ef4bba2ff60f9ab91cb0</guid>
+      <pubDate>Sun, 06 Dec 2026 17:53:00 GMT</pubDate>
+      <category>二层·媒体数据研报</category>
+      <category>媒体资金流梳理</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;新浪财经转载上海证券报&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://finance.sina.com.cn/roll/2026-12-07/doc-inkcfxsx3592838.shtml"&gt;新浪财经转载上海证券报（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】媒体梳理稳市资金变化，ETF申购与融资买入口径分开&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-12-07T01:53:00+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;86&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;回购增持、ETF申购和融资交易活跃可能改善A股宽基、券商及红利基金的流动性与风险偏好，但三者统计期间和含义不同，新增融资买入也不等于融资余额净增加。报道列示的是累计资金变化，不能把ETF全部申购认定为中央汇金买入，或把理论释放资金当作已实际入市；后续影响仍取决于持续资金流及企业盈利。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;上海证券报报道10月初以来回购增持实施金额超600亿元、股票型ETF净申购近8000亿元；11月30日以来新增融资买入约1900亿元。均为报道所述累计口径，近4000亿元为保证金调整的理论测算，非已实现净流入。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】证监会披露治理行动进展，分红及收购监管纳入专项任务</title>
+      <link>https://www.csrc.gov.cn/csrc/c100028/c7675583/content.shtml</link>
+      <guid isPermaLink="false">urn:investment-research-news:2384d682bbe39b251f736867ab894c24a329c6fd3458e76fbbe6f61c86d5e077</guid>
+      <pubDate>Sun, 06 Dec 2026 10:27:39 GMT</pubDate>
+      <category>一层·权威与一手</category>
+      <category>监管专项行动进展</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;中国证监会&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.csrc.gov.cn/csrc/c100028/c7675583/content.shtml"&gt;中国证监会（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】证监会披露治理行动进展，分红及收购监管纳入专项任务&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-12-06T18:27:39+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;98&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响A股宽基、红利及主动权益基金。追回占款、追索造假对应超发薪酬并压实审计监督，可能改善上市公司现金可得性和信息质量，影响A股宽基及主动权益基金的治理风险折价；分红、收购和审计轮换监管扩大了约束范围，也可能增加治理薄弱公司的整改成本。累计追偿与已纳入任务是进展通报，不能等同于所有公司新增分红或即时利润增长。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;证监会披露今年累计督促37家公司大股东归还占用资金超196亿元、止付追索高管薪酬超1亿元；审计委员会专项核查180家次。分红监管、收购监管、长期未更换会计师事务所公司的审计轮换、信息披露低级错误监管近期纳入专项行动。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】摩尔线程2万卡交付并点亮，新增订单与收入仍有条件</title>
+      <link>https://www.ithome.com/1/037/721.htm</link>
+      <guid isPermaLink="false">urn:investment-research-news:d704a731c3e3e01587f1680cdbbc7d51342c8d1e9c3c3a1428038061cd9512e5</guid>
+      <pubDate>Sun, 06 Dec 2026 09:48:22 GMT</pubDate>
+      <category>二层·媒体数据研报</category>
+      <category>公司公告核对报道</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;IT之家（摩尔线程公告原件核对）&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.ithome.com/1/037/721.htm"&gt;IT之家（摩尔线程公告原件核对）（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF"&gt;摩尔线程2026-047原公告（巨潮PDF，落款12月7日）（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://finance.sina.com.cn/roll/2026-12-06/doc-inkcfapq3938841.shtml"&gt;新浪转载证券时报报道（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://finance.sina.com.cn/stock/zqgd/2026-12-06/doc-inkcfhvk7058848.shtml"&gt;新浪转载e公司报道（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://finance.eastmoney.com/a/202612063948545965.html"&gt;东方财富实际转载报道（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】摩尔线程2万卡交付并点亮，新增订单与收入仍有条件&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-12-06T17:48:22+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;96&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2万卡规模交付及集群点亮为国产GPU工程化和商业落地提供了项目证据，可能影响半导体、国产算力及科技基金对相关公司的订单兑现预期；公司是GPU供应方，项目由终端客户主导。原公告明确这是阶段性进展，新增订单不确定、收入须按合同及会计原则确认，不能将交付卡数直接换算成当期营收、训练性能或持续需求。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;IT之家12月6日报道摩尔线程MTT S5000产品2万卡全部交付，对应集群已上架点亮；已与巨潮2026-047原PDF逐项核对。终端客户主导项目，经OEM及经销渠道下单；后续主要用于大模型训练，兼顾推理。&lt;/p&gt;</description>
     </item>
     <item>
       <title>【编者概括】联合声明解读：后量子迁移加快，不等于比特币已被攻破</title>
@@ -1263,12 +1290,30 @@
       <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻转述汇丰前海证券研报&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787454"&gt;华尔街见闻转述汇丰前海证券研报（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】媒体引汇丰前海看好GLP-1外包需求，需区分药物与工艺&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;83&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响创新药、医药及CDMO基金。若GLP-1治疗渗透率上升、药企扩产与外包需求兑现，部分CDMO和原料药企业可能受益；但订单还取决于具体药物、生产路线和客户选择。口服多肽与小分子药的工艺不同，不能把口服剂型放量一概等同于多肽原料药需求或中国供应商已获订单。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;当前媒体转述汇丰前海《GLP-1价值链剖析》预测2030年中国相关CDMO市场超过500亿元；数字为机构假设。orforglipron为小分子，文中口服Wegovy用量推算不可泛化为所有GLP-1的多肽需求；12月4日礼来供应报道是背景，不称本轮新获批。&lt;/p&gt;</description>
     </item>
     <item>
+      <title>【编者概括】券商策略仍有分歧：均衡、防御与成长如何取舍</title>
+      <link>https://finance.sina.com.cn/roll/2026-12-06/doc-inkcerym7634414.shtml</link>
+      <guid isPermaLink="false">urn:investment-research-news:5f6d7db09ae7f9d048cbdc45733bb53ffc3a674dede73b5606ef2c63332fb693</guid>
+      <pubDate>Sun, 06 Dec 2026 08:07:20 GMT</pubDate>
+      <category>二层·媒体数据研报</category>
+      <category>具名券商策略汇总</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;新浪财经汇总券商策略观点&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://finance.sina.com.cn/roll/2026-12-06/doc-inkcerym7634414.shtml"&gt;新浪财经汇总券商策略观点（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】券商策略仍有分歧：均衡、防御与成长如何取舍&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-12-06T16:07:20+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;81&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;券商对政策支撑、海外AI扰动和盈利兑现的判断不同，可能使A股宽基、红利及科技基金的配置偏好分化：均衡配置更依赖盈利与政策验证，偏成长策略对风险偏好和订单预期更敏感。这些是媒体转述的策略情景，缺少原报告模型与完整假设，不能把乐观目标当作保证收益，也不据“超跌”措辞触发估值低位提醒。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;新浪汇总具名券商周度策略：华泰强调反弹走向反转仍需内需政策及海外AI盈利验证，天风建议兼顾防御与成长，浙商相对看好修复式反弹。为机构观点分歧，不是确定行情或板块估值达标提醒。&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>【编者概括】媒体引美银Hartnett维持防御观点，关注信用与AI资本开支反馈</title>
       <link>https://wallstreetcn.com/articles/3787451</link>
       <guid isPermaLink="false">urn:investment-research-news:fd2ea57c4c0e4bb0d63ed77ba0d3bf805fbfd0da050e89207525e78dc34f6aa6</guid>
       <category>二层·媒体数据研报</category>
       <category>strategist_scenario</category>
       <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻转述美银Michael Hartnett观点&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787451"&gt;华尔街见闻转述美银Michael Hartnett观点（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】媒体引美银Hartnett维持防御观点，关注信用与AI资本开支反馈&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;84&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美股科技、企业债、美元及美债基金。Hartnett认为信用利差若扩大，会提高AI企业融资成本并压制资本开支与股价，这可能改变科技和企业债基金的风险收益预期；美元与美债久期表现仍取决于通胀和实际政策。他的防御情景与文中所称美银软着陆基准并不相同，不能当作市场必跌、降息必先崩盘或确定交易信号。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;当前媒体转述Michael Hartnett最新Flow Show：偏防御并提出信用利差、AI资本开支与资产价格压力链条；文章同时称美银基准仍看软着陆。为策略师情景与内部观点分歧，未当全行或市场共识。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】美联储路径预测分歧，部分机构预期明年继续加息</title>
+      <link>https://fund.eastmoney.com/a/202612063948487766.html</link>
+      <guid isPermaLink="false">urn:investment-research-news:fce7dd9dc777fa529b0c0433a62f81b0ebdeb2ea948472bc857dfdcc210d1407</guid>
+      <pubDate>Sun, 06 Dec 2026 01:18:00 GMT</pubDate>
+      <category>二层·媒体数据研报</category>
+      <category>具名利率路径观点</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;东方财富转载财联社&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://fund.eastmoney.com/a/202612063948487766.html"&gt;东方财富转载财联社（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】美联储路径预测分歧，部分机构预期明年继续加息&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-12-06T09:18:00+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;84&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美债、美元、黄金及美股基金。加息次数和持续时间的分歧会影响美债久期、美元、黄金及美股基金对贴现率的定价；若通胀黏性更强，久期和高估值资产可能承压，若增长放缓促使更早暂停，传导方向可能反转。这里是具名人士预测，取决于后续通胀、就业及政策沟通，不能把预测当作已生效利率或借此给出确定买卖结论。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;东方财富转载财联社汇总美联储路径预测：野村Jeremy Schwartz预计12月、1月、3月各加25BP；Integrated Partners的Stephen Kolano预计12月及1月后暂停。为相互不同的经济学家情景，并非FOMC决定或官方利率概率。&lt;/p&gt;</description>
     </item>
     <item>
       <title>【编者概括】媒体引马斯克称算力租赁分化，大型集群租价仍上涨</title>
@@ -2403,7 +2448,7 @@
       <link>https://polymarket.com/event/fed-decision-in-december-20260729232808632</link>
       <guid isPermaLink="false">urn:investment-research-news:11786b78851b324ed834f45db50089594281da7dea889179a4b9e4068a5e175f</guid>
       <category>三层·社交与情绪</category>
-      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;Polymarket&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://polymarket.com/event/fed-decision-in-december-20260729232808632"&gt;Polymarket（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamma-api.polymarket.com/events?slug=fed-decision-in-december-20260729232808632"&gt;Polymarket（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】Polymarket十二月利率决议合约更新&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;94&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美债、美元及黄金基金。十二月决议五项独立Yes指示价分别为0.15%、0.25%、1.5%、97.05%、1.15%，可辅助观察利率交易预期；报价受点差、流动性及结算条件影响，不能归一后当作真实互斥概率，也不是美联储官方预测。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;1&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;五项独立Yes指示价依次为降至少50、降25、不变、加25、加至少50BP；保留规则和报价时点，不归一。&lt;/p&gt;</description>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;Polymarket&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://polymarket.com/event/fed-decision-in-december-20260729232808632"&gt;Polymarket（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamma-api.polymarket.com/events?slug=fed-decision-in-december-20260729232808632"&gt;Polymarket（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】Polymarket十二月利率决议合约更新&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;94&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美债、美元及黄金基金。十二月决议五项独立Yes指示价分别为0.15%、0.25%、1.65%、96.85%、1.05%，可辅助观察利率交易预期；报价受点差、流动性及结算条件影响，不能归一后当作真实互斥概率，也不是美联储官方预测。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;1&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;五项独立Yes指示价依次为降至少50、降25、不变、加25、加至少50BP；保留规则和报价时点，不归一。&lt;/p&gt;</description>
     </item>
     <item>
       <title>【编者概括】Polymarket十二月利率决议合约更新</title>

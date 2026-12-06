@@ -8,7 +8,7 @@
     <generator>finance-news-publisher/1.1</generator>
     <ttl>60</ttl>
     <atom:link href="https://raw.githubusercontent.com/jeff-A16/investment-research-news/main/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 23:25:49 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:28:23 GMT</lastBuildDate>
     <item>
       <title>【编者概括】英伟达提交季报延期通知，披露内控重大缺陷</title>
       <link>https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm</link>
@@ -158,6 +158,14 @@
       <category>一层·权威与一手</category>
       <category>二层·媒体数据研报</category>
       <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;商务部、海关总署&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"&gt;商务部、海关总署（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html"&gt;商务部、海关总署（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://m.21jingji.com/article/20261130/herald/61569b0e0c23ec72e4c8fecbf5ebc092.html"&gt;21财经转载商务部（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://news.10jqka.com.cn/20261130/c682373841.shtml"&gt;同花顺转载官方文件（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-11-30T20:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;97&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响机器人基金、工业自动化产业。机器人整机、关节和控制软件企业的出口交付、合规成本及海外收入预期可能受影响，采购方也可能调整供应链；范围由具体参数、技术用途和许可审查决定，应逐产品核对，不能将所有机器人出口视为被禁止。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;4&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;商务部、海关总署第63号公告将满足列明重量、运动或通信等条件的腿式机器人、专用关节及相关软件和技术纳入出口许可管制，12月29日起实施；基础研究控制技术等有明确例外，符合规定的许可申请可获批准，并非一律禁运。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】联合声明解读：后量子迁移加快，不等于比特币已被攻破</title>
+      <link>https://wallstreetcn.com/articles/3787441</link>
+      <guid isPermaLink="false">urn:investment-research-news:6f2843b3513eda75772a6234f030009ce268b31fb3ec30a1917acdb4ad0e91eb</guid>
+      <category>二层·媒体数据研报</category>
+      <category>statement_context_analysis</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻（联合声明解读）&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787441"&gt;华尔街见闻（联合声明解读）（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://openai.com/index/joint-statement-recent-advances-cryptography/"&gt;OpenAI联合声明原件（12月5日）（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;Anthropic联合声明原件（12月5日）（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】联合声明解读：后量子迁移加快，不等于比特币已被攻破&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;94&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响网络安全、金融科技及比特币相关基金。后量子迁移可能增加加密资产盘点、软件改造和部分设备升级需求，影响网络安全与金融科技基金的收入预期；两家公司提前的是自身系统的迁移计划，未给全行业统一六个月期限，也未公开证明比特币签名已被攻破。支出转为厂商业绩仍取决于客户采用、产品适配和交付周期。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;12月6日媒体解读12月5日联合声明；原件确认自身系统迁移提前至2027年上半年、NIST后量子标准不受影响、公众无即时威胁且方法不公开。官方原件元数据首发早于本窗，不能把它标为本轮新公告，保留当前媒体解读身份。&lt;/p&gt;</description>
     </item>
     <item>
       <title>【编者概括】媒体称比特币12月5日晚间盘中约4.12万美元</title>
@@ -1237,6 +1245,39 @@
       <pubDate>Fri, 27 Nov 2026 21:53:20 GMT</pubDate>
       <category>二层·媒体数据研报</category>
       <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3786881"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;美国10月贸易逆差创一年半新高：受AI基建推动，进口额刷新历史纪录&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-11-28T05:53:20+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;86&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美债基金、美元、AI设备供应链。进口及逆差变化会影响GDP核算、关税预期和海外设备订单；增长修正仍取决于其他分项和后续正式数据。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;3&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;报道称美国10月商品贸易逆差1495亿美元、进口3653亿美元，并引述机构下调GDP预测；商品贸易数据与全部贸易及GDP贡献不能直接等同。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】下周关注FOMC会议与美国11月CPI</title>
+      <link>https://wallstreetcn.com/articles/3787359</link>
+      <guid isPermaLink="false">urn:investment-research-news:7ef7a186be2942d7c66c614ea239f7f00058f965cbc5276ebd53cef61482a1db</guid>
+      <category>二层·媒体数据研报</category>
+      <category>weekly_agenda</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787359"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"&gt;美联储2026年FOMC官方日历（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.bls.gov/schedule/2026/12_sched.htm"&gt;美国劳工统计局12月官方日历（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】下周关注FOMC会议与美国11月CPI&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;95&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美债、美元、黄金及股票宽基基金。美联储12月8—9日会议的政策表述与经济预测，以及北京时间12月10日21:30发布的美国11月CPI，可能改变利率路径和实际利率预期，进而影响债券久期、美元、黄金及股票估值。日期来自官方日历，数据结果和政策决定尚未发生，不能把市场报价当作确定结果。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;官方日历确认美联储12月8—9日会议附经济预测；BLS美国11月CPI排12月10日08:30美东，即北京时间21:30。当前周度观察不把会议预期、政治局惯例或停摆猜测当已作决定。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】媒体引汇丰前海看好GLP-1外包需求，需区分药物与工艺</title>
+      <link>https://wallstreetcn.com/articles/3787454</link>
+      <guid isPermaLink="false">urn:investment-research-news:81d729096b737a74e6b0eccc56eae86f5006064303e56b02a6e8e859599538bd</guid>
+      <category>二层·媒体数据研报</category>
+      <category>broker_industry_view</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻转述汇丰前海证券研报&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787454"&gt;华尔街见闻转述汇丰前海证券研报（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】媒体引汇丰前海看好GLP-1外包需求，需区分药物与工艺&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;83&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响创新药、医药及CDMO基金。若GLP-1治疗渗透率上升、药企扩产与外包需求兑现，部分CDMO和原料药企业可能受益；但订单还取决于具体药物、生产路线和客户选择。口服多肽与小分子药的工艺不同，不能把口服剂型放量一概等同于多肽原料药需求或中国供应商已获订单。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;当前媒体转述汇丰前海《GLP-1价值链剖析》预测2030年中国相关CDMO市场超过500亿元；数字为机构假设。orforglipron为小分子，文中口服Wegovy用量推算不可泛化为所有GLP-1的多肽需求；12月4日礼来供应报道是背景，不称本轮新获批。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】媒体引美银Hartnett维持防御观点，关注信用与AI资本开支反馈</title>
+      <link>https://wallstreetcn.com/articles/3787451</link>
+      <guid isPermaLink="false">urn:investment-research-news:fd2ea57c4c0e4bb0d63ed77ba0d3bf805fbfd0da050e89207525e78dc34f6aa6</guid>
+      <category>二层·媒体数据研报</category>
+      <category>strategist_scenario</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻转述美银Michael Hartnett观点&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787451"&gt;华尔街见闻转述美银Michael Hartnett观点（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】媒体引美银Hartnett维持防御观点，关注信用与AI资本开支反馈&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;84&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美股科技、企业债、美元及美债基金。Hartnett认为信用利差若扩大，会提高AI企业融资成本并压制资本开支与股价，这可能改变科技和企业债基金的风险收益预期；美元与美债久期表现仍取决于通胀和实际政策。他的防御情景与文中所称美银软着陆基准并不相同，不能当作市场必跌、降息必先崩盘或确定交易信号。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;当前媒体转述Michael Hartnett最新Flow Show：偏防御并提出信用利差、AI资本开支与资产价格压力链条；文章同时称美银基准仍看软着陆。为策略师情景与内部观点分歧，未当全行或市场共识。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】媒体引马斯克称算力租赁分化，大型集群租价仍上涨</title>
+      <link>https://www.investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000</link>
+      <guid isPermaLink="false">urn:investment-research-news:e457f52580db89eb1782ffa3101637d9ae42bf3cc0e17565be5fb0c9c4910e31</guid>
+      <pubDate>Sat, 05 Dec 2026 15:58:30 GMT</pubDate>
+      <category>二层·媒体数据研报</category>
+      <category>attributed_compute_market_view</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;Investing.com（Navamya Acharya，雅虎与见闻转载）&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000"&gt;Investing.com（Navamya Acharya，雅虎与见闻转载）（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://sg.finance.yahoo.com/news/musk-says-large-ai-chip-162830455.html"&gt;雅虎实际转载Investing.com（较晚转载）（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3787445"&gt;华尔街见闻相关报道（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://gpu-index.semianalysis.com/"&gt;SemiAnalysis公开指数方法（非B300月度数值证明）（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】媒体引马斯克称算力租赁分化，大型集群租价仍上涨&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-12-05T15:58:30.000+00:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;88&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响半导体、数据中心及科技基金。大型高速互联集群与小规模算力的用途、网络性能和融资条件不同，租赁价格分化会分别影响算力供应商收入及AI客户成本；不能用部分短约价格回落推断整体需求崩塌。马斯克所谈外租推理算力属于需求表态，并非已经签署的订单或确定营收。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;Investing.com作者Navamya Acharya12月5日15:58:30Z报道马斯克区分大型高速网络集群与较小集群租价；雅虎16:28:30Z为较晚转载，同稿不算独立来源。B300/GB300十一月跌10%为报道引研究背景，官方现有指数方法页未提供该月完整底层序列。&lt;/p&gt;</description>
     </item>
     <item>
       <title>【编者概括】明明谈A股风险偏好修复，关注三方面信号</title>
@@ -2356,6 +2397,13 @@
       <pubDate>Fri, 27 Nov 2026 23:05:13 GMT</pubDate>
       <category>二层·媒体数据研报</category>
       <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;华尔街见闻&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://wallstreetcn.com/articles/3786884"&gt;华尔街见闻（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;Anthropic周五收涨10.98%至91.88美元，重新站上发行价&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2026-11-28T07:05:13+08:00&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;86&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响Anthropic及美股科技基金。IPO股票的高波动会影响持有它的科技组合和风险偏好，但重返发行价不代表盈利或现金流已改善。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;2&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;报道Anthropic周五收盘91.88美元、上涨10.98%，重新高于83美元发行价；这是单日价格表现，不构成估值低位结论。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【编者概括】Polymarket十二月利率决议合约更新</title>
+      <link>https://polymarket.com/event/fed-decision-in-december-20260729232808632</link>
+      <guid isPermaLink="false">urn:investment-research-news:11786b78851b324ed834f45db50089594281da7dea889179a4b9e4068a5e175f</guid>
+      <category>三层·社交与情绪</category>
+      <description>&lt;dl&gt;&lt;dt&gt;&lt;strong&gt;来源&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;Polymarket&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;原始链接&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://polymarket.com/event/fed-decision-in-december-20260729232808632"&gt;Polymarket（原始出处）&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamma-api.polymarket.com/events?slug=fed-decision-in-december-20260729232808632"&gt;Polymarket（实际读取/转载）&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;标题&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;【编者概括】Polymarket十二月利率决议合约更新&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;消息产生时间&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;未知&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;置信度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;94&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;对投资的影响&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;影响美债、美元及黄金基金。十二月决议五项独立Yes指示价分别为0.15%、0.25%、1.5%、97.05%、1.15%，可辅助观察利率交易预期；报价受点差、流动性及结算条件影响，不能归一后当作真实互斥概率，也不是美联储官方预测。&lt;/dd&gt;&lt;dt&gt;&lt;strong&gt;影响度&lt;/strong&gt;&lt;/dt&gt;&lt;dd&gt;1&lt;/dd&gt;&lt;/dl&gt;&lt;p&gt;五项独立Yes指示价依次为降至少50、降25、不变、加25、加至少50BP；保留规则和报价时点，不归一。&lt;/p&gt;</description>
     </item>
     <item>
       <title>【编者概括】Polymarket十二月利率决议合约更新</title>
